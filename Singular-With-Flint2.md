@@ -8,3 +8,4 @@ A short instruction how to build Singular with Flint2
 * do "export LD_LIBRARY_PATH=/path_to_flint/lib"
 * run "./configure --with-flint=/path_to_flint"
 * run "make install"
+If you experience any kind of difficulty please let me know
