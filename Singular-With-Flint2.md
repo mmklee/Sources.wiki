@@ -4,7 +4,7 @@ A short instruction how to build Singular with Flint2
 * git clone https://mmklee@github.com/mmklee/Sources.git
 * switch to branch SingularWithFlint23
 * install Flint2 (version >= 2.3) and mpir and mpfr all in the same directory
-* if you like a dynamically linked flint: do "export LD_LIBRARY_PATH=/path_to_flint/lib"
+* if you like a dynamically linked flint: do "export LD_LIBRARY_PATH=/path_to_flint/lib" or equivalent
 * run "./configure --with-flint=/path_to_flint"
 * run "make install"
 If you experience any kind of difficulty please let me know
